@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercícios DOM - Completo</title>
+    <style>
+      .oculto {
+        display: none;
+      }
+      .marcado {
+        background-color: lightcoral;
+      }
+      .azul {
+        color: blue;
+      }
+      .grande {
+        font-size: 1.4em;
+      }
+      .destaque {
+        background-color: yellow;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Exercícios DOM - Manipulação Completa</h1>
+
+    <section id="perfil">
+      <h2>Perfil do Usuário</h2>
+      <p id="nome-usuario">Nome: <span>Desconhecido</span></p>
+      <input type="text" id="input-nome" placeholder="Digite seu nome" />
+      <button id="btn-salvar">Salvar</button>
+    </section>
+
+    <hr />
+
+    <section id="comentarios">
+      <h2>Comentários</h2>
+      <textarea
+        id="campo-comentario"
+        placeholder="Digite um comentário..."
+      ></textarea>
+      <button id="btn-comentar">Comentar</button>
+      <ul id="lista-comentarios"></ul>
+    </section>
+
+    <hr />
+
+    <section id="noticias">
+      <h2>Notícias</h2>
+      <article class="noticia">
+        <h3>Título 1</h3>
+        <p>Conteúdo da primeira notícia.</p>
+      </article>
+      <article class="noticia">
+        <h3>Título 2</h3>
+        <p>Conteúdo da segunda notícia.</p>
+      </article>
+    </section>
+
+    <script src="ativs2.js"></script>
+  </body>
+</html>

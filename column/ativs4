@@ -1,0 +1,79 @@
+ativs 4 - 23.10
+
+# Exercícios Práticos: DOM Intermediário – Delegação de Eventos, Formulários, Temporizadores e Armazenamento Local
+
+## Objetivo
+Aprofundar o uso do DOM com foco em eventos dinâmicos, manipulação de formulários, timers, armazenamento local e organização modular.
+
+---
+
+## Estrutura do Projeto
+Crie um novo projeto com os arquivos:
+
+- `index.html`
+- `script.js`
+
+---
+
+## Exercícios
+
+### Exercício 1 – Delegação de Eventos Básica
+Crie uma `<ul id="lista-tarefas">` vazia e um botão `Adicionar`.  
+Cada vez que o botão for clicado, adicione um novo `<li>` com o texto “Nova tarefa”.  
+**Use delegação de eventos** para detectar cliques em qualquer `<li>` e alterar sua cor para verde.
+
+---
+
+### Exercício 2 – Remover Itens Dinamicamente
+Usando o mesmo `<ul>`, permita que, ao clicar duas vezes em uma `<li>`, ela seja removida.  
+Dica: utilize `event.target` e o método `.remove()`.
+
+---
+
+### Exercício 3 – Capturar Dados de Formulário
+Crie um formulário com campos `nome`, `email` e um botão `Enviar`.  
+Ao clicar, mostre os valores digitados em um `<p id="saida">` no formato:  
+“Nome: [nome], Email: [email]”.
+
+---
+
+### Exercício 4 – Validação Simples de Formulário
+Se algum campo estiver vazio ao clicar em `Enviar`, mostre uma mensagem em vermelho: “Preencha todos os campos!”.  
+Caso contrário, mostre a mensagem “Formulário enviado com sucesso!”.
+
+---
+
+### Exercício 5 – Resetar Formulário
+Adicione um botão `Resetar` que limpe todos os campos e a mensagem exibida.
+
+---
+
+### Exercício 6 – Contador com Temporizador
+Crie um `<p id="contador">0</p>` e dois botões: `Iniciar` e `Parar`.  
+Ao clicar em `Iniciar`, o número deve aumentar a cada segundo.  
+Ao clicar em `Parar`, o contador deve pausar.
+
+---
+
+### Exercício 7 – Relógio em Tempo Real
+Crie um elemento `<p id="relogio"></p>` que exiba a hora atual, atualizada a cada segundo.
+
+---
+
+### Exercício 8 – Armazenar Dados no localStorage
+Quando o formulário (do exercício 3) for enviado com sucesso, salve os dados (`nome` e `email`) no `localStorage`.
+
+---
+
+### Exercício 9 – Recuperar Dados do localStorage
+Ao carregar a página, preencha automaticamente os campos do formulário com os dados armazenados no `localStorage`, se existirem.
+
+---
+
+### Exercício 10 – Mini Projeto: Lista de Tarefas Persistente
+Combine tudo:  
+- Cada tarefa adicionada (Ex. 1) deve ser salva no `localStorage`.  
+- Ao recarregar a página, a lista deve ser recriada.  
+- Itens podem ser marcados como concluídos (mudando a cor) e removidos.
+
+---
